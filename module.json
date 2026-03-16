@@ -1,0 +1,26 @@
+{
+  "id": "devin-nights-free-tokens-fantasy",
+  "title": "Devin Night's Free Tokens (Fantasy)",
+  "version": "2.0.2",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Devin Night",
+      "url": "https://immortalnights.com/",
+      "flags": {}
+    },
+    {
+      "name": "SirNiloc",
+      "email": "sirniloc@ravn-quest.com",
+      "url": "https://github.com/SirNiloc",
+      "discord": "sirniloc",
+      "flags": {}
+    }
+  ],
+  "manifest": "https://github.com/SirNiloc/devin-nights-free-tokens-fantasy/releases/latest/download/module.json",
+  "download": "https://github.com/SirNiloc/devin-nights-free-tokens-fantasy/releases/latest/download/module.zip",
+  "description": "Module for Devin Night's Free Tokens.\n\nThe really awesome tokens were made by Devin Night, he’s so hot right now.\n\nSources Site: https://immortalnights.com/\n\nToken Usage: https://immortalnights.com/tokens/token-usage-rights/"
+}
